@@ -59,13 +59,8 @@ tags: [cv, personal]
 
 <div class="pub-section-header">Teaching</div>
 
-<div class="paper-card paper-card--cv paper-card--cv-teach">
-  <span class="paper-card__badge paper-card__badge--date">2024–2025</span>
-  <span class="paper-card__badge paper-card__badge--cv-teach">BSc Thesis Co-supervision</span>
-  <p class="paper-card__title">César Robles</p>
-  <p class="paper-card__meta">Main supervisor: Elsa Prada</p>
-  <p class="paper-card__meta"><em>Quasi-Majoranas in inhomogeneous full-shell hybrid nanowires</em></p>
-</div>
+<div id="studentsfeed"></div>
+<script type="text/javascript" src="{{ '/assets/js/mystudents.js' | relative_url }}"></script>
 
 <div class="pub-section-header">Outreach</div>
 

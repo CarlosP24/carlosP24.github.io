@@ -92,7 +92,7 @@ outreachFeed({
       "date": "September 2025",
       "location": "Madrid, Spain",
       "talk_url": "https://www.madrimasd.org/lanochedelosinvestigadores/",
-      "description": "",
+      "description": "Scientific Fair for all ages students and general public. We offered a workhsop on superconductors, including both a talk and demonstrations.",
       "pdf_url": "",
       "html_url": ""
     },
@@ -106,6 +106,30 @@ outreachFeed({
       "talk_url": "https://www.madrimasd.org/feriamadridesciencia/",
       "description": "Event for primary school and high-school students in which we participated with our superconductivity workshop.",
       "pdf_url": "",
+      "html_url": ""
+    },
+    {
+      "title": "European Researchers' Night 2026",
+      "type": "Workshopper",
+      "url_slug": "ERN2026",
+      "venue": "Comunidad de Madrid",
+      "date": "September 2026",
+      "location": "Madrid, Spain",
+      "talk_url": "https://www.madrimasd.org/lanochedelosinvestigadores/",
+      "description": "Scientific Fair for all ages students and general public. We offered a workhsop on superconductors, including both a talk and demonstrations.",
+      "pdf_url": "",
+      "html_url": ""
+    },
+    {
+      "title": "Pensar en Cuántico",
+      "type": "Speaker",
+      "url_slug": "Telefonica2026",
+      "venue": "Fundación Telefónica",
+      "date": "October 2026",
+      "location": "Madrid, Spain",
+      "talk_url": "https://espacio.fundaciontelefonica.com/evento/pensar-en-cuantico-encuentros-con-estudiantes-de-bachillerato-y-fp/",
+      "description": "Session for high-school and vocational training students (Bachillerato and FP) in the Pensar en Cuántico series, accompanying the Revolución Cuántica exhibition. After a guided tour of the exhibition, Elsa Prada and I held a participatory conversation with the students about quantum physics.",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/outreach_Telefonica_2026.pdf",
       "html_url": ""
     }
   ]

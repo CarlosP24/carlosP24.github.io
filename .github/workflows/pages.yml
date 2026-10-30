@@ -56,7 +56,8 @@ jobs:
             "../js/funding.js" \
             "../js/awards.js" \
             "Payá, Carlos" \
-            "../js/publications.js"
+            "../js/publications.js" \
+            "../js/students.js"
           cd ..
           rm -rf cv/venv
 

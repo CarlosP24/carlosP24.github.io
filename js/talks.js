@@ -293,6 +293,20 @@ talksFeed({
       "cont_title": "Probing synthetic CdGM states through Critical Current in Full-shell Nanowire Josephson Junctions",
       "references": "refs-probing",
       "html_url": ""
+    },
+    {
+      "title": "Joint ICTP-WE Heraeus College on Advances in Topological Quantum Matter",
+      "type": "Contributed",
+      "url_slug": "ICTP 2026",
+      "venue": "International Center for Theoretical Physics (ICTP)",
+      "date": "October 2026",
+      "location": "Trieste, Italy",
+      "talk_url": "https://indico.ictp.it/event/11168",
+      "description": "This activity focuses on the latest advances in the investigation of topology in electronic, photonic, phononic, and atomic systems, with participation by leading theorists and experimentalists in these fields. It combines a school of two weeks, with a one-week conference.",
+      "pdf_url": "",
+      "cont_title": "Absence of Quasi-Majorana False Positives in Full-Shell Hybrid Nanowires",
+      "references": "",
+      "html_url": "https://carlosp24.github.io/files/talks_html/Absence_QuasiMajos_ICTP.html"
     }
   ]
 });
