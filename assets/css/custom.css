@@ -223,26 +223,34 @@ a:hover {
   border-top-color: #c0dcc4;
 }
 /* Outreach type badges */
+.paper-card__badge--speaker     { background: #05668D; }
 .paper-card__badge--workshopper { background: #5A8A60; }
 .paper-card__badge--logistics   { background: #888;    }
 
 /* ── CV card variant ───────────────────────────────────────────────────── */
+/* Each section gets its own accent (border + tint + badge), drawn from the
+   site palette: gold, blue, red, green, slate. */
 .paper-card--cv {
-  border-left-color: #6870A8;
-  background: #f5f5fb;
+  border-left-color: #8898A4;
+  background: #f5f7f9;
 }
+.paper-card--cv-edu   { border-left-color: #C8900A; background: #fffaf0; } /* Education      */
+.paper-card--cv-work  { border-left-color: #05668D; background: #f2f8fb; } /* Work positions */
+.paper-card--cv-teach { border-left-color: #BC4749; background: #fcf5f5; } /* Teaching       */
+.paper-card--cv-out   { border-left-color: #6A994E; background: #f4f8f1; } /* Outreach       */
+.paper-card--cv-lang  { border-left-color: #8898A4; background: #f5f7f9; } /* Languages      */
 /* CV badge types */
-.paper-card__badge--cv-edu   { background: #6870A8; } /* Education      */
-.paper-card__badge--cv-work  { background: #2D7A9A; } /* Work positions */
-.paper-card__badge--cv-teach { background: #6A9A60; } /* Teaching       */
-.paper-card__badge--cv-out   { background: #5A8A60; } /* Outreach       */
+.paper-card__badge--cv-edu   { background: #C8900A; } /* Education      */
+.paper-card__badge--cv-work  { background: #05668D; } /* Work positions */
+.paper-card__badge--cv-teach { background: #BC4749; } /* Teaching       */
+.paper-card__badge--cv-out   { background: #6A994E; } /* Outreach       */
 /* Sub-entry (e.g. visiting position) nested inside a card */
 .paper-card__sub-entry {
   font-size: 0.83em !important;
   color: #555;
   margin: 0.25em 0 0 0.5em !important;
   padding-left: 0.65em;
-  border-left: 2px solid #c0bce0;
+  border-left: 2px solid #a9cbd9;
   line-height: 1.4;
 }
 /* CV download button */
@@ -252,7 +260,7 @@ a:hover {
   gap: 8px;
   padding: 7px 18px;
   border-radius: 5px;
-  background: #6870A8;
+  background: #05668D;
   color: #fff !important;
   font-weight: 600;
   font-size: 0.9em;
@@ -287,6 +295,11 @@ a:hover {
   line-height: 1.6;
 }
 .talk-card__btn:hover { opacity: 0.78; color: inherit !important; }
+.talk-card__btn--slides {
+  background: #e8f2f7;
+  color: #05668D !important;
+  border: 1px solid #a9cbd9;
+}
 .talk-card__btn--pdf  {
   background: #fdecea;
   color: #BC4749 !important;

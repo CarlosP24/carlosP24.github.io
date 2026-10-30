@@ -28,6 +28,7 @@ function makeOutreach(feed) {
     }
 
     var BADGE = {
+        speaker:     { cls: 'paper-card__badge--speaker',     label: 'Speaker'     },
         workshopper: { cls: 'paper-card__badge--workshopper', label: 'Workshopper' },
         logistics:   { cls: 'paper-card__badge--logistics',   label: 'Logistics'   }
     };
@@ -54,6 +55,23 @@ function makeOutreach(feed) {
         if (entry.venue)    meta.push(htmlFix(entry.venue));
         if (entry.location) meta.push(htmlFix(entry.location));
 
+        // Action buttons (HTML slides + PDF)
+        var linksHtml = '';
+        if (entry.html_url || entry.pdf_url) {
+            linksHtml = '<div class="paper-card__badges">';
+            if (entry.html_url) {
+                linksHtml += '<a href="' + entry.html_url + '" target="_blank"'
+                    + ' class="talk-card__btn talk-card__btn--slides">'
+                    + '<i class="fas fa-display" aria-hidden="true"></i> Slides</a>';
+            }
+            if (entry.pdf_url) {
+                linksHtml += '<a href="' + entry.pdf_url + '" target="_blank"'
+                    + ' class="talk-card__btn talk-card__btn--pdf">'
+                    + '<i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>';
+            }
+            linksHtml += '</div>';
+        }
+
         // Description revealed on hover
         var abstractHtml = entry.description
             ? '<div class="paper-card__abstract-hover">'
@@ -70,6 +88,7 @@ function makeOutreach(feed) {
             + badgesTop
             + '<p class="paper-card__title">' + titleInner + '</p>'
             + (meta.length ? '<p class="paper-card__authors">' + meta.join(' &mdash; ') + '</p>' : '')
+            + linksHtml
             + abstractHtml
             + '</div>';
     }

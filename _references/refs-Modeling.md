@@ -5,7 +5,7 @@ author_profile: true
 ---
 {% include base_path %}
 
-The code accompanying the [tutorial](https://carlosp24.github.io/files/talk2026_02.pdf) is available in the following repository:
+The code accompanying the [tutorial](https://carlosp24.github.io/files/talks_pdf/talk2026_02.pdf) is available in the following repository:
 
 + C. Payá, [Tutorial_QuanticaHybrids](https://github.com/CarlosP24/Tutorial_QuanticaHybrids).
 

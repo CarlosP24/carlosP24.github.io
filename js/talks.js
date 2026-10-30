@@ -11,7 +11,8 @@ talksFeed({
       "description": "Graduate Summer School focused on the effects of interactions and topology in materials and low-dimensional systems.",
       "pdf_url": "",
       "cont_title": "",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "Frontiers in Condensed Matter Physics",
@@ -22,9 +23,10 @@ talksFeed({
       "location": "Copenhagen, Denmark",
       "talk_url": "https://qdev.nbi.ku.dk/summerschool/qdevnbia-summer-school-2022/",
       "description": "Graduate Summer School that covers selected topics from the frontier of condensed matter, selected by high-profile invited teachers based on their ongoing research.",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2023_04.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2023_04.pdf",
       "cont_title": "Theory of Caroli-de Gennes-Matricon analogs in full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "YouMat2023",
@@ -35,9 +37,10 @@ talksFeed({
       "location": "Madrid, Spain",
       "talk_url": "https://www.icmm.csic.es/es/icmm/i-seminario-de-jovenes-investigadores-en-materiales-youmat23",
       "description": "First Seminar for young Materials Researchers at ICMM.",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2023_04.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2023_04.pdf",
       "cont_title": "Theory of Caroli-de Gennes-Matricon analogs in full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "QuantumMatter 2023",
@@ -48,9 +51,10 @@ talksFeed({
       "location": "Madrid, Spain",
       "talk_url": "https://www.quantumconf.eu/2023/",
       "description": "International Conference aiming to gather the various communities engaged in the science and technologies of quantum information and quantum matter.",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2023_04.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2023_04.pdf",
       "cont_title": "Theory of Caroli-de Gennes-Matricon analogs in full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "Bound States in Superconducting Nanodevices",
@@ -61,9 +65,10 @@ talksFeed({
       "location": "Budapest, Hungary",
       "talk_url": "https://www.boundstates2023.eu/",
       "description": "Workshop on Andreev and Majorana bound states in nanoscale solid-state devices.",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2023_04.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2023_04.pdf",
       "cont_title": "Theory of Caroli-de Gennes-Matricon analogs in full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "Emergence of Quantum Phases in Novel Materials",
@@ -74,9 +79,10 @@ talksFeed({
       "location": "Madrid, Spain",
       "talk_url": "https://wp.icmm.csic.es/emergence/",
       "description": "Graduate Summer School focused on the effects of interactions and topology in materials and low-dimensional systems.",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2023_09.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2023_09.pdf",
       "cont_title": "Majorana zero modes in full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "Workshop on Superconductor-Semiconductor Hybrids",
@@ -89,7 +95,8 @@ talksFeed({
       "description": "Workshop sponsored by the ERC Synergy grant NONLOCAL.",
       "pdf_url": "",
       "cont_title": "",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "European School on Superconductivity and Magnetism in Quantum Materials",
@@ -100,9 +107,10 @@ talksFeed({
       "location": "Gandía, Spain",
       "talk_url": "https://superqumap.eu/european-school-on-superconductivity-and-magnetism-in-quantum-materials/",
       "description": "Interdisciplinary Graduate School on the foundations and latest depelopments of superconductivity and magnetism in quantum materials, both theoretical and experimental.",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2024_04.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2024_04.pdf",
       "cont_title": "Phenomenology of Majorana zero modes in full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "Quantum matter for Quantum Technologies Workshop",
@@ -113,9 +121,10 @@ talksFeed({
       "location": "Mainz, Germany",
       "talk_url": "https://www.spice.uni-mainz.de/qmqt-home/",
       "description": "",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2024_04.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2024_04.pdf",
       "cont_title": "Phenomenology of Majorana zero modes in full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "Condensed Matter PhD Program Anual Meeting",
@@ -126,9 +135,10 @@ talksFeed({
       "location": "Madrid, Spain",
       "talk_url": "http://doctorate-nanobio-uam.es/",
       "description": "Anual Condensed Matter Physics PhD Program meeting for PhD candidates in the topic at UAM",
-      "pdf_url": "https://carlosp24.github.io/files/talk_phenomenology_202405.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/talk_phenomenology_202405.pdf",
       "cont_title": "Phenomenology of Majorana zero modes in full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "QTYR24",
@@ -139,9 +149,10 @@ talksFeed({
       "location": "Madrid, Spain",
       "talk_url": "https://www.benasque.org/2024qtyr/",
       "description": "QTYR24, the Quantum Technologies for Young Researchers workshop, is a conference designed specifically for scientists in the early stages of their careers working in various branches of Quantum Science.",
-      "pdf_url": "https://carlosp24.github.io/files/talk_phenomenology_qtyr24.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/talk_phenomenology_qtyr24.pdf",
       "cont_title": "Phenomenology of Majorana zero modes in full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "Quantum Designer 2024",
@@ -152,9 +163,10 @@ talksFeed({
       "location": "San Sebastián, Spain",
       "talk_url": "https://qdp2024.dipc.org/",
       "description": "4th International Workshop on the most recent advances in material systems designed for studying the most intriguing physical phenomena at the nanoscale.",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2024_04.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2024_04.pdf",
       "cont_title": "Phenomenology of Majorana zero modes in full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "APS Global Physics Summit 2025",
@@ -165,9 +177,10 @@ talksFeed({
       "location": "Anaheim, CA, US",
       "talk_url": "https://summit.aps.org/events/MAR-J41/2",
       "description": "Joint March Meeting and April Meeting",
-      "pdf_url": "https://carlosp24.github.io/files/talk_Josephson_MM25.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/talk_Josephson_MM25.pdf",
       "cont_title": "Josephson effect and critical currents in topological full-shell hybrid nanowires",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "GRC on Hybrid Superconductor-Semiconductor Devices",
@@ -178,9 +191,10 @@ talksFeed({
       "location": "Les Diablerets, Switzerland",
       "talk_url": "https://www.grc.org/hybrid-superconductor-semiconductor-devices-conference/2025/",
       "description": "On the latest advances in hybrid superconductor-semiconductor technologies",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2025_04.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2025_04.pdf",
       "cont_title": "Josephson effect in topological full-shell hybrid nanowires",
-      "references": "refs-josephson"
+      "references": "refs-josephson",
+      "html_url": ""
     },
     {
       "title": "Workshop on Superconductor-Semiconductor Hybrids",
@@ -191,9 +205,10 @@ talksFeed({
       "location": "Copenhagen, Denmark",
       "talk_url": "https://qdev.nbi.ku.dk/calender/workshop-on-superconductor-semiconductor-hybrids-2025/",
       "description": "Workshop sponsored by the ERC Synergy grant NONLOCAL.",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2025_04.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2025_04.pdf",
       "cont_title": "Josephson effect in topological full-shell hybrid nanowires",
-      "references": "refs-josephson"
+      "references": "refs-josephson",
+      "html_url": ""
     },
     {
       "title": "QTYR25",
@@ -204,9 +219,10 @@ talksFeed({
       "location": "Madrid, Spain",
       "talk_url": "https://www.cuantica2025.es/qtyr-2025/",
       "description": "QTYR24, the Quantum Technologies for Young Researchers workshop, is a conference designed specifically for scientists in the early stages of their careers working in various branches of Quantum Science.",
-      "pdf_url": "https://carlosp24.github.io/files/talk_valve_202507.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/talk_valve_202507.pdf",
       "cont_title": "Fluxoid valve effect in full-shell nanowire Josephson junctions",
-      "references": ""
+      "references": "",
+      "html_url": ""
     },
     {
       "title": "Quantum Designer 2025",
@@ -217,9 +233,10 @@ talksFeed({
       "location": "San Sebastián, Spain",
       "talk_url": "https://qd100.dipc.org/",
       "description": "This special edition of the workshop celebrates the Year of Quantum Science and Technology in the inspiring setting of San Sebastián. Participants will engage in discussions on recent advances in engineered quantum systems, from conventional and topological quantum phases to complex low-dimensional materials such as graphene-based structures. The program will also highlight progress in spin-based quantum computing, spintronics, and the exploration of topologically non-trivial states in hybrid superconducting systems.",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2025_04.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2025_04.pdf",
       "cont_title": "Josephson effect in topological full-shell hybrid nanowires",
-      "references": "refs-josephson"
+      "references": "refs-josephson",
+      "html_url": ""
     },
     {
       "title": "International Workshop on Superconductor Semiconductor Hybrids",
@@ -230,9 +247,10 @@ talksFeed({
       "location": "Villard-de-Lans, France",
       "talk_url": "https://iwssh.sciencesconf.org/",
       "description": "Hybrid devices based on superconducting and semiconducting materials are attracting increasing interest in the field of quantum circuits, due to their potential to replace more conventional tunnel Josephson junction-based components. One of their main advantages lies in the ability to tune the junction parameters via an electrostatic gate.Recently, significant results have been achieved, both in fundamental research (Josephson diode effect, chiral superconducting current) and in quantum applications (Josephson amplifiers based on graphene or two-dimensional electron gases, gate-tunable superconducting qubits).The goal of this workshop is to bring together international experts in hybrid devices, recognized for their scientific contributions and pedagogical quality, to present their findings in a way that is accessible to the scientific community.",
-      "pdf_url": "https://carlosp24.github.io/files/Poster2026_02.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2026_02.pdf",
       "cont_title": "Non-Hermitian Skin Effect and Electronic Nonlocal Transport",
-      "references": "refs-NHRashba"
+      "references": "refs-NHRashba",
+      "html_url": ""
     },
     {
       "title": "International Workshop on Superconductor Semiconductor Hybrids",
@@ -243,9 +261,38 @@ talksFeed({
       "location": "Villard-de-Lans, France",
       "talk_url": "https://iwssh.sciencesconf.org/",
       "description": "Hybrid devices based on superconducting and semiconducting materials are attracting increasing interest in the field of quantum circuits, due to their potential to replace more conventional tunnel Josephson junction-based components. One of their main advantages lies in the ability to tune the junction parameters via an electrostatic gate.Recently, significant results have been achieved, both in fundamental research (Josephson diode effect, chiral superconducting current) and in quantum applications (Josephson amplifiers based on graphene or two-dimensional electron gases, gate-tunable superconducting qubits).The goal of this workshop is to bring together international experts in hybrid devices, recognized for their scientific contributions and pedagogical quality, to present their findings in a way that is accessible to the scientific community.",
-      "pdf_url": "https://carlosp24.github.io/files/talk2026_02.pdf",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/talk2026_02.pdf",
       "cont_title": "Realistic Modeling of 1D Hybrid Superconductors",
-      "references": "refs-Modeling"
+      "references": "refs-Modeling",
+      "html_url": ""
+    },
+    {
+      "title": "QTYR26",
+      "type": "Contributed",
+      "url_slug": "QTYR 2026",
+      "venue": "PhD and Young Scientsits in Quantum Technologies Network (PYSQT)",
+      "date": "June 2026",
+      "location": "Valencia, Spain",
+      "talk_url": "https://www.cuantica2025.es/qtyr-2026/",
+      "description": "QTYR24, the Quantum Technologies for Young Researchers workshop, is a conference designed specifically for scientists in the early stages of their careers working in various branches of Quantum Science.",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/talk_Absence_qtyr26.pdf",
+      "cont_title": "Absence of Quasi-Majorana False Positives in Full-Shell Hybrid Nanowires",
+      "references": "",
+      "html_url": ""
+    },
+    {
+      "title": "INC Summer School 2026 - Condensed Matter meets Quantum Technologies",
+      "type": "Poster",
+      "url_slug": "INC 2026",
+      "venue": "Instituto Nicolás Cabrera, Universidad Autónoma de Madrid (UAM)",
+      "date": "September 2026",
+      "location": "Miraflores de la Sierra, Spain",
+      "talk_url": "https://www.inc.uam.es/summer-school-2026/",
+      "description": "The International Summer School “Nicolás Cabrera” series has been addressing cutting-edge topics in materials science, condensed matter, and material physics since 1994. The School gathers scientists from around the world for a few days of intense scientific exchange in a uniquely pleasant and interactive environment.The International Summer School “Nicolás Cabrera” series has been addressing cutting-edge topics in materials science, condensed matter, and material physics since 1994. The School gathers scientists from around the world for a few days of intense scientific exchange in a uniquely pleasant and interactive environmentThe International Summer School “Nicolás Cabrera” series has been addressing cutting-edge topics in materials science, condensed matter, and material physics since 1994. The School gathers scientists from around the world for a few days of intense scientific exchange in a uniquely pleasant and interactive environment.",
+      "pdf_url": "https://carlosp24.github.io/files/talks_pdf/Poster2026_09.pdf",
+      "cont_title": "Probing synthetic CdGM states through Critical Current in Full-shell Nanowire Josephson Junctions",
+      "references": "refs-probing",
+      "html_url": ""
     }
   ]
 });

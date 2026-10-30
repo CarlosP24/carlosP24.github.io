@@ -5,7 +5,7 @@ author_profile: true
 ---
 {% include base_path %}
 
-All results presented in this [poster](https://carlosp24.github.io/files/Poster2025_04.pdf) are available in the following preprints and publications.
+All results presented in this [poster](https://carlosp24.github.io/files/talks_pdf/Poster2025_04.pdf) are available in the following preprints and publications.
 
 On the full-shell nanowire theory and experimental demonstration of Caroli-de Gennes-Matricon analog states:
 + M. T. Deng, C. Payá, P. San-Jose, E. Prada, C.M. Marcus and S. Vaitiekėnas, *Caroli-de Gennes-Matricon Analogs in Full-Shell Hybrid Nanowires*, [Phys. Rev. Lett. 134, 206302 (2025)](https://doi.org/10.1103/PhysRevLett.134.206302).

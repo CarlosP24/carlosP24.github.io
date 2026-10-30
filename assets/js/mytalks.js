@@ -67,10 +67,15 @@ function makeTalks(feed) {
               + htmlFix(entry.cont_title) + '</em></span></p>'
             : '';
 
-        // Aesthetic action buttons (PDF + references)
+        // Aesthetic action buttons (HTML slides + PDF + references)
         var linksHtml = '';
-        if (entry.pdf_url || entry.references) {
+        if (entry.html_url || entry.pdf_url || entry.references) {
             linksHtml = '<div class="paper-card__badges">';
+            if (entry.html_url) {
+                linksHtml += '<a href="' + entry.html_url + '" target="_blank"'
+                    + ' class="talk-card__btn talk-card__btn--slides">'
+                    + '<i class="fas fa-display" aria-hidden="true"></i> Slides</a>';
+            }
             if (entry.pdf_url) {
                 linksHtml += '<a href="' + entry.pdf_url + '" target="_blank"'
                     + ' class="talk-card__btn talk-card__btn--pdf">'
