@@ -23,7 +23,7 @@ tags: [cv, personal]
   <span class="paper-card__badge paper-card__badge--cv-edu">PhD</span>
   <p class="paper-card__title">Condensed Matter Physics</p>
   <p class="paper-card__authors">Universidad Autónoma de Madrid</p>
-  <p class="paper-card__meta">Tentative completion: February 2027</p>
+  <p class="paper-card__meta">Tentative completion: March 2027</p>
 </div>
 
 <div class="paper-card paper-card--cv paper-card--cv-edu">
