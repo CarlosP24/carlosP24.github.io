@@ -98,10 +98,24 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          # Re-apply the generated files on top of the latest main instead of
+          # rebasing, so a newer commit on main (e.g. on a re-run) can't cause a
+          # binary merge conflict on CV.pdf.
+          tmp=$(mktemp -d)
+          mkdir -p "$tmp/js" "$tmp/files"
+          cp js/*.js "$tmp/js/"
+          cp files/CV.pdf "$tmp/files/"
+          git fetch origin main
+          git reset --hard origin/main
+          cp "$tmp"/js/*.js js/
+          cp "$tmp/files/CV.pdf" files/CV.pdf
           git add js/*.js files/CV.pdf
-          git diff --cached --quiet || git commit -m "Update generated JS files and CV.pdf [skip ci]"
-          git pull --rebase origin main
-          git push
+          if git diff --cached --quiet; then
+            echo "Generated files unchanged; nothing to commit."
+          else
+            git commit -m "Update generated JS files and CV.pdf [skip ci]"
+            git push origin HEAD:main
+          fi
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
