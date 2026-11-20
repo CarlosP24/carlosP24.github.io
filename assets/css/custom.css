@@ -310,3 +310,44 @@ a:hover {
   color: #6A5840 !important;
   border: 1px solid #d0c4b0;
 }
+/* ── Featured outreach talk (thumbnail + text) ─────────────────────────── */
+.outreach-feature {
+  display: flex;
+  gap: 1.1em;
+  align-items: stretch;
+  padding: 0.85em 1em;
+}
+.outreach-feature__thumb {
+  flex: 0 0 40%;
+  max-width: 290px;
+  align-self: center;
+  display: block;
+  overflow: hidden;
+  border-radius: 3px;
+  border: 1px solid #c0dcc4;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+.outreach-feature__thumb:hover {
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+  transform: translateY(-1px);
+}
+.outreach-feature__thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+.outreach-feature__body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.outreach-feature .paper-card__title { padding-right: 0; margin-top: 0.1em !important; }
+.outreach-feature .paper-card__summary { margin-bottom: 0; }
+.outreach-feature .paper-card__badges { margin-top: auto !important; padding-top: 0.6em; }
+@media (max-width: 600px) {
+  .outreach-feature { flex-direction: column; }
+  .outreach-feature__thumb { flex-basis: auto; max-width: none; }
+}
