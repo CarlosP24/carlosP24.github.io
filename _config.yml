@@ -339,6 +339,11 @@ featured_dois:
 notable_dois:
   - "10.1103/9jdy-b418"
 
+# APS Editors' Suggestion papers – arXiv IDs (no version) or DOIs.
+# Tagged with the APS logo in Publications and Highlights; combinable with featured/notable.
+editors_suggestion:
+  - "10.1103/8vql-tyn3"   # Paya:PRB26a
+
 # HTML Compression
 # - http://jch.penibelst.de/
 compress_html:

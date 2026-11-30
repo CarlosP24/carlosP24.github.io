@@ -64,9 +64,20 @@
       .replace(/\\\\/g, '');                             // \\ → ''
   }
 
+  /* APS Editors' Suggestion keys (arXiv IDs or DOIs), read from #featured-highlights */
+  var esKeys = {};
+  function isEditors(entry) {
+    var id = getArxivId(entry);
+    return !!((entry.doi && esKeys[entry.doi]) || (id && esKeys[id]));
+  }
+  var EDITORS_TAG = '<span class="paper-card__editors-tag" title="Editors\' Suggestion (APS)">'
+    + '<img src="/images/aps-logo.svg" alt="APS" class="paper-card__editors-logo">'
+    + 'Editors\'&nbsp;Suggestion</span>';
+
   function buildCard(entry, featured) {
     var isPreprint = !entry.journal_ref || entry.journal_ref.length <= 1;
     var arxivId    = getArxivId(entry);
+    var editors    = isEditors(entry);
     var jInfo      = isPreprint ? null : getJournalInfo(entry.journal_ref);
 
     /* Badge */
@@ -101,8 +112,12 @@
       );
     }
 
-    return '<div class="paper-card' + (featured ? ' paper-card--featured' : '') + '">'
-      + (featured ? '<span class="paper-card__featured-tag">&#9733;&nbsp;Featured</span>' : '')
+    var cardClass = featured ? ' paper-card--featured' : (editors ? ' paper-card--editors' : '');
+    var tags = (featured ? '<span class="paper-card__featured-tag">&#9733;&nbsp;Featured</span>' : '')
+      + (editors ? EDITORS_TAG : '');
+
+    return '<div class="paper-card' + cardClass + '">'
+      + (tags ? '<span class="paper-card__tags">' + tags + '</span>' : '')
       + '<span class="paper-card__badge ' + badgeClass + '">' + badgeLabel + '</span>'
       + '<p class="paper-card__title"><a href="' + titleLink + '">' + entry.title + '</a></p>'
       + '<p class="paper-card__authors">' + boldMyName(entry.authors) + '</p>'
@@ -125,6 +140,8 @@
     if (featuredContainer) {
       var rawDois = featuredContainer.getAttribute('data-dois') || '';
       rawDois.split(',').forEach(function(d) { var doi = d.trim(); if (doi) featuredDois[doi] = true; });
+      var rawEs = featuredContainer.getAttribute('data-editors-suggestion') || '';
+      rawEs.split(',').forEach(function(d) { var key = d.trim(); if (key) esKeys[key] = true; });
       var featuredHtml = '';
       for (var fi = 0; fi < entries.length; fi++) {
         if (entries[fi].doi && featuredDois[entries[fi].doi]) {

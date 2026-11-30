@@ -21,7 +21,7 @@ Feel free to reach out via email at [carlos.paya@csic.es](mailto:carlos.paya@csi
 
 ## Highlights
 
-<div id="featured-highlights" data-dois="{{ site.featured_dois | join: ',' }}"></div>
+<div id="featured-highlights" data-dois="{{ site.featured_dois | join: ',' }}" data-editors-suggestion="{{ site.editors_suggestion | join: ',' }}"></div>
 
 <div id="auto-highlights"></div>
 <script src="{{ '/assets/js/highlights.js' | relative_url }}"></script>

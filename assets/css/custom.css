@@ -129,7 +129,8 @@ a:hover {
 }
 /* Featured tag inside the index: cancel float so it sits inline */
 .paper-card__index .paper-card__featured-tag,
-.paper-card__index .paper-card__notable-tag {
+.paper-card__index .paper-card__notable-tag,
+.paper-card__index .paper-card__editors-tag {
   float: none;
   margin: 0;
   font-family: sans-serif;
@@ -169,6 +170,39 @@ a:hover {
   letter-spacing: 0.05em; text-transform: uppercase;
   color: #8898A4;
   margin-top: 0.1em;
+}
+
+/* ── APS Editors' Suggestion variant (APS blue) ────────────────────── */
+.paper-card--editors {
+  border-left-color: #00538b;
+  background: #f3f8fc;
+}
+.paper-card__editors-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  font-size: 0.72em; font-weight: bold;
+  letter-spacing: 0.05em; text-transform: uppercase;
+  color: #00538b;
+  white-space: nowrap;
+}
+.paper-card__editors-logo {
+  height: 1.5em;
+  width: auto;
+  margin: 0 !important;
+  vertical-align: middle;
+}
+/* Tag group on Highlights cards (top-right, several tags side by side) */
+.paper-card__tags {
+  float: right;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8em;
+  margin-top: 0.1em;
+}
+.paper-card__tags .paper-card__featured-tag {
+  float: none;
+  margin: 0;
 }
 
 /* ── Section labels above auto-generated cards ─────────────────────────── */
