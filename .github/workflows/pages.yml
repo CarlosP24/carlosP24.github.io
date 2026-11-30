@@ -45,6 +45,9 @@ jobs:
       - name: Prepare CV
         shell: bash
         run: |
+          # APS Editors' Suggestion DOIs/arXiv IDs from _config.yml, tagged in the CV
+          export EDITORS_SUGGESTION=$(ruby -ryaml -e 'puts (YAML.load_file("_config.yml")["editors_suggestion"] || []).join(",")')
+          echo "Editors' Suggestion: $EDITORS_SUGGESTION"
           cd cv
           python3 -m venv venv
           source venv/bin/activate
