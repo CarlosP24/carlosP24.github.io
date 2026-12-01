@@ -45,9 +45,10 @@ jobs:
       - name: Prepare CV
         shell: bash
         run: |
-          # APS Editors' Suggestion DOIs/arXiv IDs from _data/paper_labels.yml, tagged in the CV
-          export EDITORS_SUGGESTION=$(ruby -ryaml -e 'l = (YAML.load_file("_data/paper_labels.yml")["labels"] || []).find { |x| x["id"] == "editors_suggestion" }; puts ((l && l["papers"]) || []).join(",")')
-          echo "Editors' Suggestion: $EDITORS_SUGGESTION"
+          # Labels marked `cv: true` in _data/paper_labels.yml (external
+          # recognitions such as Editors' Suggestion), tagged in the CV as JSON
+          export PAPER_LABELS="$(ruby -ryaml -rjson -e 'puts JSON.generate((YAML.load_file("_data/paper_labels.yml")["labels"] || []).select { |l| l["cv"] })')"
+          echo "CV paper labels: $PAPER_LABELS"
           cd cv
           python3 -m venv venv
           source venv/bin/activate

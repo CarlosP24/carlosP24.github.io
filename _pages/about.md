@@ -21,6 +21,6 @@ Feel free to reach out via email at [carlos.paya@csic.es](mailto:carlos.paya@csi
 
 ## Highlights
 
-<div id="highlights"></div>
+<div id="paper-highlights"></div>
 {% include paper_labels.html %}
 <script src="{{ '/assets/js/highlights.js' | relative_url }}"></script>

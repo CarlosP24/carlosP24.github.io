@@ -149,7 +149,7 @@
     if (latestPreprint) html += '<p class="paper-card__section-label">Latest preprint</p>' + buildCard(latestPreprint);
     if (latestPub)      html += '<p class="paper-card__section-label">Latest publication</p>' + buildCard(latestPub);
 
-    var el = document.getElementById('highlights');
+    var el = document.getElementById('paper-highlights');
     if (el) el.innerHTML = html;
   };
 

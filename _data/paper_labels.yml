@@ -13,7 +13,12 @@
 #   background  card background
 #   highlight   true: papers with this label are candidates for the
 #               landing-page Highlights (see `highlights` below)
-#   papers      DOIs or arXiv IDs (without version). Always quote them:
+#   cv          true: also tag these papers in the PDF CV. Meant for external
+#               recognitions (e.g. Editors' Suggestion), not for your own
+#               Featured/Notable. A logo needs a PDF with the same base name in
+#               the CV repo's images/ (aps-logo.svg -> images/aps-logo.pdf);
+#               without it the CV tag shows the icon, if any, or just the name.
+#   papers     DOIs or arXiv IDs (without version). Always quote them:
 #               an unquoted arXiv ID like 2501.05419 is read as a number.
 #
 # The order of `labels` matters: tags appear in this order, and the first
@@ -37,12 +42,13 @@ labels:
       - "10.1103/w9tp-3bbq"
       - "10.1103/PhysRevLett.134.206302"
 
-  - id: editors_suggestion   # id also read by the CV build (.github/workflows/pages.yml)
+  - id: editors_suggestion
     name: "Editors' Suggestion"
     logo: "/images/aps-logo.svg"
     color: "#00538b"
     background: "#f3f8fc"
     highlight: true
+    cv: true
     papers:
       - "10.1103/8vql-tyn3"   # Paya:PRB26a
 
