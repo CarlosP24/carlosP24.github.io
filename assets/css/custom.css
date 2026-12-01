@@ -127,12 +127,8 @@ a:hover {
   align-items: center;
   gap: 0.4em;
 }
-/* Featured tag inside the index: cancel float so it sits inline */
-.paper-card__index .paper-card__featured-tag,
-.paper-card__index .paper-card__notable-tag,
-.paper-card__index .paper-card__editors-tag {
-  float: none;
-  margin: 0;
+/* Label tags inside the index sit inline */
+.paper-card__index .paper-label {
   font-family: sans-serif;
 }
 
@@ -146,47 +142,22 @@ a:hover {
   line-height: 1;
 }
 
-/* ── Featured card variant (tier 1 – gold) ──────────────────────────── */
-.paper-card--featured {
-  border-left-color: #C8900A;
-  background: #fffdf5;
+/* ── Labelled cards (Featured, Notable, Editors' Suggestion, …) ──────────
+   Colours come from _data/paper_labels.yml via --label-color / --label-bg. */
+.paper-card--labelled {
+  border-left-color: var(--label-color);
+  background: var(--label-bg);
 }
-.paper-card__featured-tag {
-  float: right;
-  font-size: 0.72em; font-weight: bold;
-  letter-spacing: 0.05em; text-transform: uppercase;
-  color: #C8900A;
-  margin-top: 0.1em;
-}
-
-/* ── Notable card variant (tier 2 – silver) ────────────────────────── */
-.paper-card--notable {
-  border-left-color: #8898A4;
-  background: #f5f7f9;
-}
-.paper-card__notable-tag {
-  float: right;
-  font-size: 0.72em; font-weight: bold;
-  letter-spacing: 0.05em; text-transform: uppercase;
-  color: #8898A4;
-  margin-top: 0.1em;
-}
-
-/* ── APS Editors' Suggestion variant (APS blue) ────────────────────── */
-.paper-card--editors {
-  border-left-color: #00538b;
-  background: #f3f8fc;
-}
-.paper-card__editors-tag {
+.paper-label {
   display: inline-flex;
   align-items: center;
   gap: 0.35em;
   font-size: 0.72em; font-weight: bold;
   letter-spacing: 0.05em; text-transform: uppercase;
-  color: #00538b;
+  color: var(--label-color);
   white-space: nowrap;
 }
-.paper-card__editors-logo {
+.paper-label__logo {
   height: 1.5em;
   width: auto;
   margin: 0 !important;
@@ -199,10 +170,6 @@ a:hover {
   align-items: center;
   gap: 0.8em;
   margin-top: 0.1em;
-}
-.paper-card__tags .paper-card__featured-tag {
-  float: none;
-  margin: 0;
 }
 
 /* ── Section labels above auto-generated cards ─────────────────────────── */

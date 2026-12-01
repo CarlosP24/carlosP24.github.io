@@ -92,30 +92,9 @@ function pubGetJournalInfo(ref) {
     return { label: m ? m[1].trim() : 'Journal', highIF: false };
 }
 
-// APS Editors' Suggestion tag (logo + label), shared look with highlights.js
-function pubEditorsTag() {
-    return '<span class="paper-card__editors-tag" title="Editors\' Suggestion (APS)">'
-        + '<img src="/images/aps-logo.svg" alt="APS" class="paper-card__editors-logo">'
-        + 'Editors\'&nbsp;Suggestion</span>';
-}
-
 function makearXiv(feed) {
     var x = 0;
     var html = '';
-
-    // Read featured DOIs from the container element
-    var feedEl = document.getElementById('arxivfeed');
-    var featuredDois = {};
-    var notableDois = {};
-    var esKeys = {};   // APS Editors' Suggestion: arXiv IDs or DOIs
-    if (feedEl) {
-        var raw = feedEl.getAttribute('data-featured-dois') || '';
-        raw.split(',').forEach(function(d) { var doi = d.trim(); if (doi) featuredDois[doi] = true; });
-        var raw2 = feedEl.getAttribute('data-notable-dois') || '';
-        raw2.split(',').forEach(function(d) { var doi = d.trim(); if (doi) notableDois[doi] = true; });
-        var raw3 = feedEl.getAttribute('data-editors-suggestion') || '';
-        raw3.split(',').forEach(function(d) { var key = d.trim(); if (key) esKeys[key] = true; });
-    }
 
     // Determine number of entries to show
     var num_entries;
@@ -139,24 +118,11 @@ function makearXiv(feed) {
     // ── Card renderer ────────────────────────────────────────────────────────
     function renderEntry(entry, displayIndex) {
         var isPreprint = !entry.journal_ref || entry.journal_ref.length <= 1;
-        // arXiv ID
-        var arxivId = null;
-        var absMatch = entry.id.match(/arxiv\.org\/abs\/([^\/\?#]+)/i);
-        if (absMatch && absMatch[1]) {
-            arxivId = absMatch[1].replace(/v\d+$/, '');
-        }
+        var arxivId = PaperLabels.arxivId(entry);
 
-        var isFeatured = !!(entry.doi && featuredDois[entry.doi]);
-        var isEditors  = !!((entry.doi && esKeys[entry.doi]) || (arxivId && esKeys[arxivId]));
-        var isNotable  = !isFeatured && !!(entry.doi && notableDois[entry.doi]);
-        // Card colour priority: featured > editors' suggestion > notable
-        var cardClass  = isFeatured ? ' paper-card--featured'
-                       : (isEditors ? ' paper-card--editors'
-                       : (isNotable ? ' paper-card--notable' : ''));
-        var tierTag    = (isEditors ? pubEditorsTag() : '')
-            + (isFeatured
-                ? '<span class="paper-card__featured-tag">&#9733;&nbsp;Featured</span>'
-                : (isNotable ? '<span class="paper-card__notable-tag">&#9733;&nbsp;Notable</span>' : ''));
+        // Labels (Featured, Editors' Suggestion, …) from _data/paper_labels.yml
+        var card    = PaperLabels.cardAttrs(entry);
+        var tierTag = PaperLabels.tagsHtml(entry);
 
         // Badge
         var jInfo = isPreprint ? null : pubGetJournalInfo(entry.journal_ref);
@@ -218,7 +184,7 @@ function makearXiv(feed) {
             year
         ].join(' '));
 
-        return '<div class="paper-card' + cardClass + '" data-search="' + searchBlob.replace(/"/g, '&quot;') + '">'
+        return '<div class="paper-card' + card.cls + '"' + card.style + ' data-search="' + searchBlob.replace(/"/g, '&quot;') + '">'
             + '<span class="paper-card__index">'
             + tierTag
             + '[P' + displayIndex + ']</span>'

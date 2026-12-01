@@ -45,8 +45,8 @@ jobs:
       - name: Prepare CV
         shell: bash
         run: |
-          # APS Editors' Suggestion DOIs/arXiv IDs from _config.yml, tagged in the CV
-          export EDITORS_SUGGESTION=$(ruby -ryaml -e 'puts (YAML.load_file("_config.yml")["editors_suggestion"] || []).join(",")')
+          # APS Editors' Suggestion DOIs/arXiv IDs from _data/paper_labels.yml, tagged in the CV
+          export EDITORS_SUGGESTION=$(ruby -ryaml -e 'l = (YAML.load_file("_data/paper_labels.yml")["labels"] || []).find { |x| x["id"] == "editors_suggestion" }; puts ((l && l["papers"]) || []).join(",")')
           echo "Editors' Suggestion: $EDITORS_SUGGESTION"
           cd cv
           python3 -m venv venv

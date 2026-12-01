@@ -330,19 +330,8 @@ tag_archive:
 #     tag: /tags/:name/
 
 
-# Featured paper DOIs – shown in Highlights (about page) and highlighted in Publications
-featured_dois:
-  - "10.1103/w9tp-3bbq"
-  - "10.1103/PhysRevLett.134.206302"
-
-# Notable paper DOIs (tier-2, silver highlight in Publications only)
-notable_dois:
-  - "10.1103/9jdy-b418"
-
-# APS Editors' Suggestion papers – arXiv IDs (no version) or DOIs.
-# Tagged with the APS logo in Publications and Highlights; combinable with featured/notable.
-editors_suggestion:
-  - "10.1103/8vql-tyn3"   # Paya:PRB26a
+# Paper labels (Featured, Notable, Editors' Suggestion, …) and the landing-page
+# Highlights are configured in _data/paper_labels.yml
 
 # HTML Compression
 # - http://jch.penibelst.de/

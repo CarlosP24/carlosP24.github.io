@@ -1,0 +1,55 @@
+# Paper labels
+# ============
+# Tags shown on paper cards, both in Publications and in the landing-page
+# Highlights. To add a new kind of label, add an entry to `labels`; no code
+# changes are needed.
+#
+# Fields of each label:
+#   id          unique key, also used as CSS class `paper-card--<id>`
+#   name        text on the tag
+#   icon        a symbol shown before the name (e.g. "★")         } use one
+#   logo        an image shown before the name (path from site root) } of them
+#   color       tag colour and card left border
+#   background  card background
+#   highlight   true: papers with this label are candidates for the
+#               landing-page Highlights (see `highlights` below)
+#   papers      DOIs or arXiv IDs (without version). Always quote them:
+#               an unquoted arXiv ID like 2501.05419 is read as a number.
+#
+# The order of `labels` matters: tags appear in this order, and the first
+# label a paper has sets its card colours.
+
+highlights:
+  curated: 2      # how many of the latest `highlight: true` papers to show
+  max_papers: 3   # cap for the whole section, including latest preprint/publication
+  # The latest preprint and latest publication always show. If one of them is
+  # already shown as a curated paper, its own "Latest …" card is dropped.
+  # Curated papers fill the remaining slots, newest first.
+
+labels:
+  - id: featured
+    name: "Featured"
+    icon: "★"
+    color: "#C8900A"
+    background: "#fffdf5"
+    highlight: true
+    papers:
+      - "10.1103/w9tp-3bbq"
+      - "10.1103/PhysRevLett.134.206302"
+
+  - id: editors_suggestion   # id also read by the CV build (.github/workflows/pages.yml)
+    name: "Editors' Suggestion"
+    logo: "/images/aps-logo.svg"
+    color: "#00538b"
+    background: "#f3f8fc"
+    highlight: true
+    papers:
+      - "10.1103/8vql-tyn3"   # Paya:PRB26a
+
+  - id: notable
+    name: "Notable"
+    icon: "★"
+    color: "#8898A4"
+    background: "#f5f7f9"
+    papers:
+      - "10.1103/9jdy-b418"

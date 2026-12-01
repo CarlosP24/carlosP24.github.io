@@ -1,9 +1,15 @@
-/* Auto-generate the "Latest preprint" and "Latest published" highlight cards
-   on the about page from the arXiv publications feed (/js/publications.js).
+/* Build the landing-page Highlights from the arXiv publications feed
+   (/js/publications.js) and the labels in _data/paper_labels.yml.
 
    Card order:
-     1. Latest unsubmitted preprint  (if any)
-     2. Latest published paper
+     1. Curated papers: the latest `highlights.curated` papers carrying a
+        label with `highlight: true` (e.g. Featured)
+     2. Latest preprint      (dropped if already shown as a curated paper)
+     3. Latest publication   (dropped if already shown as a curated paper)
+
+   At most `highlights.max_papers` cards. The latest preprint and publication
+   always show; curated papers fill the remaining slots, newest first.
+   "Latest" follows the order of the arXiv feed.
 
    Abstracts are revealed on hover via CSS (.paper-card__abstract-hover).
    Badge colour encodes journal impact factor:
@@ -43,10 +49,7 @@
     return { label: m ? m[1].trim() : 'Journal', highIF: false };
   }
 
-  function getArxivId(entry) {
-    var m = (entry.id || '').match(/abs\/(\d{4}\.\d+)/);
-    return m ? m[1] : null;
-  }
+  var getArxivId = PaperLabels.arxivId;
 
   function boldMyName(authors) {
     return (authors || '').replace(/Carlos Payá/g, '<strong>Carlos Payá</strong>');
@@ -64,20 +67,9 @@
       .replace(/\\\\/g, '');                             // \\ → ''
   }
 
-  /* APS Editors' Suggestion keys (arXiv IDs or DOIs), read from #featured-highlights */
-  var esKeys = {};
-  function isEditors(entry) {
-    var id = getArxivId(entry);
-    return !!((entry.doi && esKeys[entry.doi]) || (id && esKeys[id]));
-  }
-  var EDITORS_TAG = '<span class="paper-card__editors-tag" title="Editors\' Suggestion (APS)">'
-    + '<img src="/images/aps-logo.svg" alt="APS" class="paper-card__editors-logo">'
-    + 'Editors\'&nbsp;Suggestion</span>';
-
-  function buildCard(entry, featured) {
+  function buildCard(entry) {
     var isPreprint = !entry.journal_ref || entry.journal_ref.length <= 1;
     var arxivId    = getArxivId(entry);
-    var editors    = isEditors(entry);
     var jInfo      = isPreprint ? null : getJournalInfo(entry.journal_ref);
 
     /* Badge */
@@ -112,11 +104,10 @@
       );
     }
 
-    var cardClass = featured ? ' paper-card--featured' : (editors ? ' paper-card--editors' : '');
-    var tags = (featured ? '<span class="paper-card__featured-tag">&#9733;&nbsp;Featured</span>' : '')
-      + (editors ? EDITORS_TAG : '');
+    var card = PaperLabels.cardAttrs(entry);
+    var tags = PaperLabels.tagsHtml(entry);
 
-    return '<div class="paper-card' + cardClass + '">'
+    return '<div class="paper-card' + card.cls + '"' + card.style + '>'
       + (tags ? '<span class="paper-card__tags">' + tags + '</span>' : '')
       + '<span class="paper-card__badge ' + badgeClass + '">' + badgeLabel + '</span>'
       + '<p class="paper-card__title"><a href="' + titleLink + '">' + entry.title + '</a></p>'
@@ -130,42 +121,35 @@
 
   /* ── arXiv feed callback ──────────────────────────────────────────────── */
   window.jsonarXivFeed = function (feed) {
-    var entries        = feed.entries || [];
-    var latestPreprint = null;
-    var latestPub      = null;
+    var entries  = feed.entries || [];
+    var settings = PaperLabels.config.highlights || {};
+    var nCurated = settings.curated    != null ? settings.curated    : 2;
+    var maxCards = settings.max_papers != null ? settings.max_papers : 3;
 
-    /* ── Featured cards (one per DOI in data-dois) ──────────────────── */
-    var featuredDois = {};
-    var featuredContainer = document.getElementById('featured-highlights');
-    if (featuredContainer) {
-      var rawDois = featuredContainer.getAttribute('data-dois') || '';
-      rawDois.split(',').forEach(function(d) { var doi = d.trim(); if (doi) featuredDois[doi] = true; });
-      var rawEs = featuredContainer.getAttribute('data-editors-suggestion') || '';
-      rawEs.split(',').forEach(function(d) { var key = d.trim(); if (key) esKeys[key] = true; });
-      var featuredHtml = '';
-      for (var fi = 0; fi < entries.length; fi++) {
-        if (entries[fi].doi && featuredDois[entries[fi].doi]) {
-          featuredHtml += buildCard(entries[fi], true);
-        }
-      }
-      featuredContainer.outerHTML = featuredHtml;
-    }
+    function isPublished(e) { return !!(e.journal_ref && e.journal_ref.length > 1); }
 
-    /* Skip featured papers in the auto-highlights so they don't appear twice */
-    for (var i = 0; i < entries.length; i++) {
-      var e      = entries[i];
-      if (e.doi && featuredDois[e.doi]) continue;
-      var hasPub = e.journal_ref && e.journal_ref.length > 1;
-      if (!latestPreprint && !hasPub) latestPreprint = e;
-      if (!latestPub      &&  hasPub) latestPub      = e;
-      if (latestPreprint && latestPub) break;
-    }
+    var curated = entries.filter(PaperLabels.isHighlight).slice(0, nCurated);
+    var latestPreprint = entries.filter(function (e) { return !isPublished(e); })[0] || null;
+    var latestPub      = entries.filter(isPublished)[0] || null;
+    var latest = [latestPreprint, latestPub].filter(Boolean);
 
-    var html = '';
-    if (latestPreprint) html += '<p class="paper-card__section-label">Latest preprint</p>' + buildCard(latestPreprint, false);
-    if (latestPub)      html += '<p class="paper-card__section-label">Latest publication</p>' + buildCard(latestPub, false);
+    /* Latest preprint/publication always show (as curated cards if they are
+       curated); the other curated papers fill the remaining slots. */
+    var slots = maxCards - latest.length;
+    curated = curated.filter(function (e) {
+      if (latest.indexOf(e) !== -1) return true;
+      return slots-- > 0;
+    });
 
-    var el = document.getElementById('auto-highlights');
+    /* A "Latest …" paper that is also curated is shown once, as curated */
+    if (curated.indexOf(latestPreprint) !== -1) latestPreprint = null;
+    if (curated.indexOf(latestPub)      !== -1) latestPub      = null;
+
+    var html = curated.map(buildCard).join('');
+    if (latestPreprint) html += '<p class="paper-card__section-label">Latest preprint</p>' + buildCard(latestPreprint);
+    if (latestPub)      html += '<p class="paper-card__section-label">Latest publication</p>' + buildCard(latestPub);
+
+    var el = document.getElementById('highlights');
     if (el) el.innerHTML = html;
   };
 
